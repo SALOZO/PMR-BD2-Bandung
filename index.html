@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMR BD2 - Palang Merah Remaja SMP Bina Dharma 2 Bandung</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <!-- <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>❤️</text></svg>"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="Assets/Logo.png" alt="" width="50" height="50" class="me-2">
+                <div>
+                    <span class="fw-bold fs-4 text-dark">PMR <span class="text-danger">BD2</span></span>
+                    <span class="d-block small text-muted">Palang Merah Remaja</span>
+                </div>
+            </a>
+            
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item mx-2">
+                        <a class="nav-link fw-medium" href="#tentang">
+                            <i class="bi bi-info-circle me-1"></i>Tentang
+                        </a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link fw-medium" href="#kegiatan">
+                            <i class="bi bi-calendar-event me-1"></i>Kegiatan
+                        </a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link fw-medium" href="#penghargaan">
+                            <i class="bi bi-trophy me-1"></i>Penghargaan
+                        </a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link fw-medium" href="#kontak">
+                            <i class="bi bi-envelope me-1"></i>Kontak
+                        </a>
+                    </li>
+                    <!-- <li class="nav-item ms-2 mt-2 mt-lg-0">
+                        <button class="btn btn-danger rounded-pill px-4 fw-medium" id="btn-nav-gabung">
+                            <i class="bi bi-people-fill me-1"></i>Gabung PMR
+                        </button>
+                    </li> -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-5 mt-5 pt-lg-0">
+        <div class="container py-lg-5">
+            <div class="row align-items-center py-5">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h1 class="display-4 fw-bold mb-3">
+                        <span class="d-block text-danger">Bersama Peduli</span>
+                        <span class="d-block">Bersama Membantu</span>
+                    </h1>
+                    <p class="lead text-muted mb-4">
+                        Palang Merah Remaja SMP Bina Dharma 2 Bandung
+                    </p>
+                    <p class="mb-4">
+                        Organisasi kemanusiaan sekolah yang membentuk karakter peduli sosial, kesehatan, dan siap membantu sesama melalui berbagai kegiatan positif.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <!-- <button class="btn btn-danger btn-lg px-4 rounded-pill fw-medium" id="btn-gabung">
+                            <i class="bi bi-people-fill me-2"></i>Gabung PMR Sekarang
+                        </button> -->
+                        <a href="#kegiatan" class="btn btn-outline-danger btn-lg px-4 rounded-pill fw-medium">
+                            <i class="bi bi-play-circle me-2"></i>Lihat Kegiatan
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="position-relative">
+                        <div class="hero-cards">
+                            <div class="floating-card card-1 bg-white shadow-lg rounded-4 p-4 text-center position-absolute" style="width: 180px; top: 0; left: 0;">
+                                <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                                    <i class="bi bi-heart-pulse fs-3"></i>
+                                </div>
+                                <h5 class="fw-bold mb-0">Peduli Sesama</h5>
+                            </div>
+                            <div class="floating-card card-2 bg-white shadow-lg rounded-4 p-4 text-center position-absolute" style="width: 180px; top: 30%; right: 10%;">
+                                <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                                    <i class="bi bi-plus-circle fs-3"></i>
+                                </div>
+                                <h5 class="fw-bold mb-0">Pertolongan Pertama</h5>
+                            </div>
+                            <div class="floating-card card-3 bg-white shadow-lg rounded-4 p-4 text-center position-absolute" style="width: 180px; bottom: 10%; left: 20%;">
+                                <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                                    <i class="bi bi-people-fill fs-3"></i>
+                                </div>
+                                <h5 class="fw-bold mb-0">Komunitas Solid</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang PMR Section -->
+    <section id="tentang" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Tentang <span class="text-danger">PMR BD2</span></h2>
+                <p class="lead text-muted mb-4">Menjadi wadah pengembangan karakter remaja yang peduli dan bertanggung jawab</p>
+                <div class="d-flex justify-content-center align-items-center">
+                    <div class="bg-danger" style="width: 60px; height: 2px;"></div>
+                    <!-- <div class="mx-3 text-danger"><i class="bi bi-heart-fill"></i></div> -->
+                    <div class="bg-danger" style="width: 60px; height: 2px;"></div>
+                </div>
+            </div>
+            
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <h3 class="fw-bold mb-4">Membangun Generasi Peduli <span class="text-danger">Sejak Dini</span></h3>
+                    <p class="mb-4">Palang Merah Remaja (PMR) adalah organisasi kepemudaan di bawah naungan Palang Merah Indonesia (PMI) yang bertujuan untuk membina dan mengembangkan remaja dalam bidang kesehatan, kemanusiaan, dan kepemimpinan.</p>
+                    
+                    <div class="row g-4 mb-4">
+                        <div class="col-md-4">
+                            <div class="text-center p-4 bg-white rounded-4 shadow-sm border border-1">
+                                <div class="display-6 fw-bold text-danger mb-2 stat-number" data-count="150">0</div>
+                                <div class="text-muted">Anggota Aktif</div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="text-center p-4 bg-white rounded-4 shadow-sm border border-1">
+                                <div class="display-6 fw-bold text-danger mb-2 stat-number" data-count="12">0</div>
+                                <div class="text-muted">Kegiatan</div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="text-center p-4 bg-white rounded-4 shadow-sm border border-1">
+                                <div class="display-6 fw-bold text-danger mb-2 stat-number" data-count="5">0</div>
+                                <div class="text-muted">Penghargaan</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="mb-4">Di SMP Bina Dharma 2 Bandung, PMR telah aktif sejak 2010 dan telah meluluskan ratusan anggota yang memiliki jiwa sosial tinggi dan keterampilan pertolongan pertama.</p>
+                    
+                    <a href="#kontak" class="btn btn-danger rounded-pill px-4 fw-medium">
+                        <i class="bi bi-chat-dots me-2"></i>Tanya Informasi
+                    </a>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                        <i class="bi bi-bullseye fs-4"></i>
+                                    </div>
+                                    <h4 class="card-title fw-bold">Visi Kami</h4>
+                                    <p class="card-text">Membentuk generasi muda yang sehat, peduli, dan siap membantu sesama dalam segala situasi.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                        <i class="bi bi-list-task fs-4"></i>
+                                    </div>
+                                    <h4 class="card-title fw-bold">Misi Kami</h4>
+                                    <p class="card-text">Memberikan pelatihan, pengalaman, dan wadah untuk berkontribusi dalam kegiatan kemanusiaan.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                        <i class="bi bi-heart fs-4"></i>
+                                    </div>
+                                    <h4 class="card-title fw-bold">Nilai Inti</h4>
+                                    <p class="card-text">Kemanusiaan, kesukarelaan, kenetralan, kemandirian, kesatuan, kesemestaan.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                        <i class="bi bi-clock-history fs-4"></i>
+                                    </div>
+                                    <h4 class="card-title fw-bold">Sejak 2010</h4>
+                                    <p class="card-text">Telah berkontribusi selama lebih dari 13 tahun dalam membina remaja peduli kemanusiaan.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kegiatan Section -->
+    <section id="kegiatan" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Kegiatan <span class="text-danger">Unggulan</span></h2>
+                <p class="lead text-muted">Berbagai program dan aktivitas yang membentuk karakter anggota PMR</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 border-0 shadow-lg rounded-4">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-plus-circle fs-4"></i>
+                                </div>
+                                <span class="badge bg-danger rounded-pill">Wajib</span>
+                            </div>
+                            <h4 class="card-title fw-bold mb-3">Pertolongan Pertama</h4>
+                            <p class="card-text mb-4">Pelatihan mendalam tentang penanganan cedera, pendarahan, dan keadaan darurat medis.</p>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-danger me-2"></i>Basic Life Support</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-danger me-2"></i>Penanganan Luka</li>
+                                <li><i class="bi bi-check-circle-fill text-danger me-2"></i>Evakuasi Korban</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 border-0 shadow-lg rounded-4">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-droplet fs-4"></i>
+                                </div>
+                                <span class="badge bg-primary rounded-pill">Rutin</span>
+                            </div>
+                            <h4 class="card-title fw-bold mb-3">Donor Darah</h4>
+                            <p class="card-text mb-4">Kerjasama dengan PMI Kota Bandung untuk menyelenggarakan donor darah sekolah.</p>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-danger me-2"></i>Sosialisasi</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-danger me-2"></i>Pendaftaran Donor</li>
+                                <li><i class="bi bi-check-circle-fill text-danger me-2"></i>Pendampingan</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 border-0 shadow-lg rounded-4">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-people fs-4"></i>
+                                </div>
+                                <span class="badge bg-success rounded-pill">Sosial</span>
+                            </div>
+                            <h4 class="card-title fw-bold mb-3">Bakti Sosial</h4>
+                            <p class="card-text mb-4">Kunjungan dan bantuan kepada masyarakat sekitar, panti asuhan, dan penyandang disabilitas.</p>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-danger me-2"></i>Kunjungan Rutin</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-danger me-2"></i>Bantuan Pokok</li>
+                                <li><i class="bi bi-check-circle-fill text-danger me-2"></i>Kegiatan Hiburan</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100 border-0 shadow-lg rounded-4">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-mortarboard fs-4"></i>
+                                </div>
+                                <span class="badge bg-warning rounded-pill text-dark">Edukasi</span>
+                            </div>
+                            <h4 class="card-title fw-bold mb-3">Edukasi Kesehatan</h4>
+                            <p class="card-text mb-4">Penyuluhan tentang pola hidup sehat, bahaya narkoba, dan gizi seimbang untuk remaja.</p>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-danger me-2"></i>Seminar Sehat</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-danger me-2"></i>Diskusi Interaktif</li>
+                                <li><i class="bi bi-check-circle-fill text-danger me-2"></i>Kampanye Sekolah</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- <div class="text-center mt-5 pt-4">
+                <p class="lead mb-3">Ingin melihat jadwal kegiatan lengkap?</p>
+                <button class="btn btn-danger btn-lg rounded-pill px-4 fw-medium" id="btn-jadwal">
+                    <i class="bi bi-calendar-week me-2"></i>Lihat Kalender Kegiatan
+                </button>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- Penghargaan Section -->
+    <section id="penghargaan" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Penghargaan <span class="text-danger">& Prestasi</span></h2>
+                <p class="lead text-muted mb-4">Bukti dedikasi dan komitmen kami dalam kegiatan kemanusiaan dan sosial</p>
+                <div class="d-flex justify-content-center align-items-center">
+                    <div class="bg-danger" style="width: 60px; height: 2px;"></div>
+                    <div class="mx-3 text-danger"><i class="bi bi-trophy-fill"></i></div>
+                    <div class="bg-danger" style="width: 60px; height: 2px;"></div>
+                </div>
+            </div>
+            
+            <!-- Filter Buttons -->
+            <!-- <div class="d-flex justify-content-center flex-wrap gap-2 mb-5"> -->
+                <!-- <button class="btn btn-outline-danger active filter-btn rounded-pill px-4" data-filter="all">Semua</button> -->
+                <!-- <button class="btn btn-outline-danger filter-btn rounded-pill px-4" data-filter="kota">Tingkat Kota</button> -->
+                <!-- <button class="btn btn-outline-danger filter-btn rounded-pill px-4" data-filter="provinsi">Tingkat Provinsi</button> -->
+                <!-- <button class="btn btn-outline-danger filter-btn rounded-pill px-4" data-filter="nasional">Tingkat Nasional</button> -->
+                <!-- <button class="btn btn-outline-danger filter-btn rounded-pill px-4" data-filter="sekolah">Sekolah</button> -->
+            <!-- </div> -->
+            
+            <!-- Awards Grid -->
+            <div class="row g-4 mb-5" id="awards-grid">
+                <!-- Award 1 -->
+                <div class="col-lg-4 col-md-6 award-item" data-category="nasional">
+                    <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden">
+                        <div class="card-header bg-gradient bg-danger text-white py-4">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="award-badge bg-warning rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-trophy-fill fs-4"></i>
+                                </div>
+                                <span class="badge bg-white text-dark rounded-pill fs-6">2023</span>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <h4 class="card-title fw-bold mb-2">Juara 1 Lomba Pertolongan Pertama PMI Nasional</h4>
+                            <span class="badge bg-danger bg-opacity-10 text-danger rounded-pill mb-3">Tingkat Nasional</span>
+                            <p class="card-text mb-4">Memenangkan kompetensi pertolongan pertama tingkat nasional yang diadakan oleh PMI Pusat di Jakarta.</p>
+                            <div class="d-flex flex-wrap gap-3 mb-3">
+                                <div class="d-flex align-items-center text-muted small">
+                                    <i class="bi bi-calendar text-danger me-2"></i>
+                                    <span>Nov 2023</span>
+                                </div>
+                                <div class="d-flex align-items-center text-muted small">
+                                    <i class="bi bi-geo-alt text-danger me-2"></i>
+                                    <span>Jakarta</span>
+                                </div>
+                                <div class="d-flex align-items-center text-muted small">
+                                    <i class="bi bi-people text-danger me-2"></i>
+                                    <span>5 Anggota</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Award 2 -->
+                <div class="col-lg-4 col-md-6 award-item" data-category="provinsi">
+                    <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden">
+                        <div class="card-header bg-gradient bg-secondary text-white py-4">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="award-badge bg-light text-dark rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-trophy-fill fs-4"></i>
+                                </div>
+                                <span class="badge bg-white text-dark rounded-pill fs-6">2022</span>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <h4 class="card-title fw-bold mb-2">Juara 2 Lomba Kesehatan Remaja Jawa Barat</h4>
+                            <span class="badge bg-secondary bg-opacity-10 text-secondary rounded-pill mb-3">Tingkat Provinsi</span>
+                            <p class="card-text mb-4">Meraih posisi kedua dalam lomba kesehatan remaja yang diselenggarakan oleh Dinas Kesehatan Provinsi Jawa Barat.</p>
+                            <div class="d-flex flex-wrap gap-3 mb-3">
+                                <div class="d-flex align-items-center text-muted small">
+                                    <i class="bi bi-calendar text-danger me-2"></i>
+                                    <span>Agu 2022</span>
+                                </div>
+                                <div class="d-flex align-items-center text-muted small">
+                                    <i class="bi bi-geo-alt text-danger me-2"></i>
+                                    <span>Bandung</span>
+                                </div>
+                                <div class="d-flex align-items-center text-muted small">
+                                    <i class="bi bi-people text-danger me-2"></i>
+                                    <span>3 Anggota</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Award 3 -->
+                <div class="col-lg-4 col-md-6 award-item" data-category="kota">
+                    <div class="card h-100 border-0 shadow-lg rounded-4 overflow-hidden">
+                        <div class="card-header bg-gradient bg-warning text-dark py-4">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="award-badge bg-danger rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                    <i class="bi bi-trophy-fill fs-4 text-white"></i>
+                                </div>
+                                <span class="badge bg-white text-dark rounded-pill fs-6">2023</span>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <h4 class="card-title fw-bold mb-2">PMR Teraktif Kota Bandung</h4>
+                            <span class="badge bg-warning bg-opacity-10 text-warning rounded-pill mb-3">Tingkat Kota</span>
+                            <p class="card-text mb-4">Dinobatkan sebagai PMR sekolah paling aktif di Kota Bandung berdasarkan jumlah kegiatan dan partisipasi.</p>
+                            <div class="d-flex flex-wrap gap-3 mb-3">
+                                <div class="d-flex align-items-center text-muted small">
+                                    <i class="bi bi-calendar text-danger me-2"></i>
+                                    <span>Des 2023</span>
+                                </div>
+                                <div class="d-flex align-items-center text-muted small">
+                                    <i class="bi bi-geo-alt text-danger me-2"></i>
+                                    <span>Bandung</span>
+                                </div>
+                                <div class="d-flex align-items-center text-muted small">
+                                    <i class="bi bi-graph-up text-danger me-2"></i>
+                                    <span>32 Kegiatan</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4 pt-0">
+                            <div class="d-flex gap-2">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>  
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Hubungi <span class="text-danger">Kami</span></h2>
+                <p class="lead text-muted">Tersedia untuk informasi, pertanyaan, dan pendaftaran anggota baru</p>
+            </div>
+            
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px;">
+                                        <i class="bi bi-geo-alt fs-5"></i>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-2">Lokasi Sekolah</h5>
+                                    <p class="card-text small">Jl. Babakan Sari No.131, <br> Babakan Sari, Kec. Kiaracondong, Kota Bandung, Jawa Barat 40283</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px;">
+                                        <i class="bi bi-envelope fs-5"></i>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-2">Email Resmi</h5>
+                                    <p class="card-text small">pmrbd2bandung@gmail.com</p>
+                                    <small class="text-muted">Respon dalam 1-2 hari kerja</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px;">
+                                        <i class="fa-brands fa-tiktok fs-5"></i>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-2">Media Sosial</h5>
+                                    <p class="card-text small">@pmrmadyasmpbd2.bdg</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px;">
+                                        <i class="bi bi-instagram fs-5"></i>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-2">Media Sosial</h5>
+                                    <p class="card-text small">pmrsmpbinadharma2_bandung</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <div class="card border-0 shadow-sm h-100">
+                                <div class="card-body p-4">
+                                    <div class="icon-wrapper bg-danger bg-opacity-10 text-danger rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 50px; height: 50px;">
+                                        <i class="bi bi-clock fs-5"></i>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-2">Jam Operasional</h5>
+                                    <p class="card-text small">Senin - Jumat<br>08.00 - 15.00 WIB</p>
+                                    <small class="text-muted">Sabtu untuk kegiatan khusus</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="card border-0 shadow-lg rounded-4">
+                        <div class="card-body p-4 p-md-5">
+                            <h4 class="card-title fw-bold mb-3">Pertanyaan Cepat</h4>
+                            <p class="text-muted mb-4">Kirim pertanyaan Anda dan kami akan membalas secepatnya</p>
+                            
+                            <form id="formPertanyaan">
+                                <div class="mb-3">
+                                    <label for="nama" class="form-label fw-medium">Nama Lengkap</label>
+                                    <input type="text" class="form-control form-control-lg rounded-3" id="nama" placeholder="Masukkan nama Anda" required>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label for="email" class="form-label fw-medium">Email</label>
+                                    <input type="email" class="form-control form-control-lg rounded-3" id="email" placeholder="nama@email.com" required>
+                                </div>
+                                
+                                <div class="mb-4">
+                                    <label for="pesan" class="form-label fw-medium">Pertanyaan Anda</label>
+                                    <textarea class="form-control form-control-lg rounded-3" id="pesan" rows="4" placeholder="Tulis pertanyaan Anda di sini..." required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-danger btn-lg w-100 rounded-3 fw-medium">
+                                    <i class="bi bi-send me-2"></i>Kirim Pertanyaan
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="bg-dark text-white py-5">
+    <div class="container py-4">
+
+        <!-- Top Footer -->
+        <div class="row g-4">
+            <!-- Logo & Deskripsi -->
+            <div class="col-lg-4">
+                <a class="navbar-brand d-flex align-items-center text-white mb-3" href="#">
+                    <div>
+                        <span class="fw-bold fs-4">PMR <span class="text-danger">BD2</span></span>
+                        <span class="d-block small text-light">SMP Bina Dharma 2 Bandung</span>
+                    </div>
+                </a>
+
+                <p class="text-light">
+                    Membentuk generasi muda yang peduli, terampil, dan siap membantu sesama
+                    dalam semangat kemanusiaan.
+                </p>
+
+                <div class="d-flex gap-3 mt-3">
+                    <a href="https://www.instagram.com/pmrsmpbinadharma2_bandung?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                       style="width: 40px; height: 40px;">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@pmrmadyasmpbd2.bdg?is_from_webapp=1&sender_device=pc" class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                       style="width: 40px; height: 40px;">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                    <a href="#" class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                       style="width: 40px; height: 40px;">
+                        <i class="bi bi-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-4">
+                <h5 class="fw-bold mb-4">Tautan Cepat</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2">
+                        <a href="#tentang" class="text-light text-decoration-none">
+                            <i class="bi bi-chevron-right me-1"></i> Tentang PMR
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#kegiatan" class="text-light text-decoration-none">
+                            <i class="bi bi-chevron-right me-1"></i> Kegiatan
+                        </a>
+                    </li>
+                    <li class="mb-2">
+                        <a href="#penghargaan" class="text-light text-decoration-none">
+                            <i class="bi bi-chevron-right me-1"></i> Penghargaan
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#kontak" class="text-light text-decoration-none">
+                            <i class="bi bi-chevron-right me-1"></i> Kontak
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <hr class="my-5 border-light">
+
+        <!-- Bottom Footer -->
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                <p class="mb-0 text-light">
+                    &copy; <span id="currentYear"></span> PMR SMP Bina Dharma 2 Bandung.
+                    Semua hak dilindungi.
+                </p>
+            </div>
+    </div>
+</footer>
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
